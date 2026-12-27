@@ -1,0 +1,5 @@
+/mnt/hdd2/College/TUS/Container Design and Deployment/CA1/productservice/src/main/java/com/tus/product/ProductserviceApplication.java
+/mnt/hdd2/College/TUS/Container Design and Deployment/CA1/productservice/src/main/java/com/tus/product/controller/ProductRestController.java
+/mnt/hdd2/College/TUS/Container Design and Deployment/CA1/productservice/src/main/java/com/tus/product/dto/Coupon.java
+/mnt/hdd2/College/TUS/Container Design and Deployment/CA1/productservice/src/main/java/com/tus/product/model/Product.java
+/mnt/hdd2/College/TUS/Container Design and Deployment/CA1/productservice/src/main/java/com/tus/product/repos/ProductRepo.java

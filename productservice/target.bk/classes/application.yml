@@ -1,0 +1,13 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    url: jdbc:mysql://servicedb.cnqeka0g8su2.eu-north-1.rds.amazonaws.com/servicedb
+    username: admin
+    password: "Cardiff1"
+server:
+  port: 9090
+couponService:
+  url: http://172.31.36.25:9091/couponapi/coupons/
+
